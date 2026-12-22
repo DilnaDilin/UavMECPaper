@@ -1756,8 +1756,9 @@ def run_trial(args) -> Dict:
                 # assignment_mode="nearest",
                 # assignment_mode="priority_capacity",
                 assignment_mode="nearest_capacity",
-                fitness_mode="current"
-                # fitness_mode = "cple"
+                # fitness_mode="current"
+                fitness_mode = "cple"
+                # fitness_mode="multi"
             )
         else:
             ev = Evaluator(
@@ -1765,7 +1766,8 @@ def run_trial(args) -> Dict:
                 sc,
                 assignment_mode="nearest",
                 # assignment_mode="priority_capacity",
-                fitness_mode="current"
+                # fitness_mode="current"
+                fitness_mode="cple"
             )
         # print(f"Algorithm: {m}, Assignment mode: {ev.assignment_mode}")
         ev.record = bool(record) and m == "Hybrid"
@@ -2276,7 +2278,7 @@ def main():
     ap.add_argument(
         "--fitness-mode",
         choices=["current", "multi", "cple"],
-        default="current"
+        default="cple"
     )
     # ap.add_argument("--seed", type=int, default=1)
     ap.add_argument(

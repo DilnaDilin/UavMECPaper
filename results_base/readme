@@ -7,3 +7,8 @@ now check is the final
 now newfile is the final only - cco hybrid
 Newmethod.py new initilization mechanism for cco pccahi
 Now NewOne adding new assignement mechanism
+now new allocation and asssignment in enhanced.py (deadline_priority)
+Enhancedmode1 is the latest file- it has cco, enhanced cco(same as cco) and hybrid,-for priority admission, there is one commented part,
+that part uses remaining cpu, current one does not use the remaining cpu
+EnhancedMode2 - 2 enhancement are added in ccoenhnced pop and iter 50,100
+EnhancementMode3-same but pop and iter 30,60
