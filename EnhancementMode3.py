@@ -88,8 +88,8 @@ class Config:
     f_max: float = 2e9               # f_max [Hz]
     f_tot: float = 3e9               # f_max^tot [Hz]
     k1: float = 1e-27                # effective switched-capacitance coefficient
-    pop: int = 30                    # P
-    gens: int = 60                   # G_max
+    pop: int = 500                    # P
+    gens: int = 100                   # G_max
     omega: float = 0.7               # inertia weight
     c1: float = 1.5                  # cognitive coefficient
     c2: float = 1.5                  # social coefficient

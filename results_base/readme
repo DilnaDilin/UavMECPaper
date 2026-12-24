@@ -12,3 +12,4 @@ Enhancedmode1 is the latest file- it has cco, enhanced cco(same as cco) and hybr
 that part uses remaining cpu, current one does not use the remaining cpu
 EnhancedMode2 - 2 enhancement are added in ccoenhnced pop and iter 50,100
 EnhancementMode3-same but pop and iter 30,60
+EnhancementMode4-New two enhancements are added, from cco changed initilization from pccahi to random(EnhancementMode4 is there with very large population and iter giving good results)
